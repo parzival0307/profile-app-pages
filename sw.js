@@ -1,4 +1,4 @@
-const CACHE = 'profile-app-v25'
+const CACHE = 'profile-app-v27'
 const APP_BASE = new URL('./', self.location.href)
 const appUrl = (path = '') => new URL(path, APP_BASE).href
 
@@ -8,7 +8,13 @@ self.addEventListener('install', (event) => {
     const shell = await fetch(appUrl())
     if (!shell.ok) throw new Error('Unable to precache the application shell.')
     await cache.put(appUrl(), shell)
-    await cache.addAll([appUrl('icon.svg'), appUrl('manifest.webmanifest')])
+    await cache.addAll([
+      appUrl('icon.svg'),
+      appUrl('icon-192.png'),
+      appUrl('icon-512.png'),
+      appUrl('apple-touch-icon.png'),
+      appUrl('manifest.webmanifest'),
+    ])
 
     const manifestResponse = await fetch(appUrl('asset-manifest.json'))
     if (!manifestResponse.ok) throw new Error('Unable to load the Vite asset manifest.')
