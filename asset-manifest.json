@@ -1,6 +1,6 @@
 {
-  "_jspdf.es.min-BvgZkUO_.js": {
-    "file": "assets/jspdf.es.min-BvgZkUO_.js",
+  "_jspdf.es.min-B-NYgNC6.js": {
+    "file": "assets/jspdf.es.min-B-NYgNC6.js",
     "name": "jspdf.es.min",
     "isDynamicEntry": true,
     "imports": [
@@ -13,21 +13,21 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-pzzfrUHQ.js",
+    "file": "assets/index-CwTGQvVu.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_jspdf.es.min-BvgZkUO_.js",
+      "_jspdf.es.min-B-NYgNC6.js",
       "node_modules/@capacitor/filesystem/dist/esm/index.js",
       "node_modules/@capacitor/share/dist/esm/index.js"
     ],
     "css": [
-      "assets/index-CfGrkaaj.css"
+      "assets/index-BdBLZJxH.css"
     ]
   },
   "node_modules/@capacitor/filesystem/dist/esm/index.js": {
-    "file": "assets/esm-Il-CEkas.js",
+    "file": "assets/esm-BqxLVM9p.js",
     "name": "esm",
     "src": "node_modules/@capacitor/filesystem/dist/esm/index.js",
     "isDynamicEntry": true,
@@ -39,7 +39,7 @@
     ]
   },
   "node_modules/@capacitor/filesystem/dist/esm/web.js": {
-    "file": "assets/web-CoC4zt01.js",
+    "file": "assets/web-C8Z1u0bq.js",
     "name": "web",
     "src": "node_modules/@capacitor/filesystem/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -49,7 +49,7 @@
     ]
   },
   "node_modules/@capacitor/share/dist/esm/index.js": {
-    "file": "assets/esm-DTm314-y.js",
+    "file": "assets/esm-Cbj51oOp.js",
     "name": "esm",
     "src": "node_modules/@capacitor/share/dist/esm/index.js",
     "isDynamicEntry": true,
@@ -61,7 +61,7 @@
     ]
   },
   "node_modules/@capacitor/share/dist/esm/web.js": {
-    "file": "assets/web-CY6jeGRJ.js",
+    "file": "assets/web-ERF5hbYg.js",
     "name": "web",
     "src": "node_modules/@capacitor/share/dist/esm/web.js",
     "isDynamicEntry": true,
@@ -70,12 +70,12 @@
     ]
   },
   "node_modules/canvg/lib/index.es.js": {
-    "file": "assets/index.es-C78M2mCp.js",
+    "file": "assets/index.es-CeVU0-XM.js",
     "name": "index.es",
     "src": "node_modules/canvg/lib/index.es.js",
     "isDynamicEntry": true,
     "imports": [
-      "_jspdf.es.min-BvgZkUO_.js",
+      "_jspdf.es.min-B-NYgNC6.js",
       "index.html"
     ]
   },
