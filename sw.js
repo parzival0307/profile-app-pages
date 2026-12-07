@@ -1,4 +1,4 @@
-const CACHE = 'profile-app-v27'
+const CACHE = 'profile-app-v28'
 const APP_BASE = new URL('./', self.location.href)
 const appUrl = (path = '') => new URL(path, APP_BASE).href
 
